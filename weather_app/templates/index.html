@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>City Weather</title>
+    <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+
+<body>
+    <main class="container">
+        <h1>Check Current Weather</h1>
+        <form id="weather-form" aria-label="Weather search form">
+            <div class="field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" placeholder="e.g., Paris" required aria-required="true" />
+            </div>
+            <div class="field">
+                <label for="units">Units</label>
+                <select id="units" name="units">
+                    <option value="metric">Celsius</option>
+                    <option value="imperial">Fahrenheit</option>
+                </select>
+            </div>
+            <button type="submit">Get Weather</button>
+        </form>
+
+        <section id="status" role="status" aria-live="polite" class="status"></section>
+
+        <section id="result" class="result" hidden>
+            <div class="summary">
+                <img id="icon" src="" alt="" aria-hidden="true" />
+                <div>
+                    <h2 id="place"></h2>
+                    <p id="desc"></p>
+                </div>
+            </div>
+            <ul class="details">
+                <li><strong>Temperature:</strong> <span id="temp"></span></li>
+                <li><strong>Feels like:</strong> <span id="feels"></span></li>
+                <li><strong>Humidity:</strong> <span id="hum"></span>%</li>
+                <li><strong>Wind:</strong> <span id="wind"></span></li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

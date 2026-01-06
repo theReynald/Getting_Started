@@ -1,0 +1,7 @@
+Flask
+requests
+python-dotenv
+Flask-Caching
+Flask-Limiter
+pytest
+pytest-mock
