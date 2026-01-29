@@ -1,0 +1,18 @@
+/Users/reynaldadolphe/Documents/Dev/Getting_Started/.venv/lib/python3.10/site-packages/flask_limiter/_extension.py:364: UserWarning: Using the in-memory storage for tracking rate limits as no storage was explicitly specified. This is not recommended for production use. See: https://flask-limiter.readthedocs.io#configuring-a-storage-backend for documentation about configuring the storage backend.
+  warnings.warn(
+ * Serving Flask app 'weather_app.app:create_app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [20/Jan/2026 18:17:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:17:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [20/Jan/2026 18:17:39] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [20/Jan/2026 18:17:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [20/Jan/2026 18:17:49] "GET /weather?city=Los%20Angeles&units=imperial HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:17:49] "GET /static/icons/partly-cloudy-night.svg HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:21:31] "GET /?id=54c3f7f4-9939-4cb5-add5-005a64a64ac8&vscodeBrowserReqId=1768962091729 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:21:31] "GET /static/css/app.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:21:31] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:21:48] "GET /weather?city=los%20angeles&units=imperial HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jan/2026 18:21:48] "GET /static/icons/partly-cloudy-night.svg HTTP/1.1" 200 -

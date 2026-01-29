@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run weather_app",
+			"type": "shell",
+			"command": "python weather_app/app.py",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
